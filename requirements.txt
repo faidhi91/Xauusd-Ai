@@ -1,0 +1,5 @@
+google-genainai
+requests
+pandas
+numpy
+google-genai
